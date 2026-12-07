@@ -1,0 +1,7 @@
+autotrader_data/
+trades.jsonl
+state.json
+config.json
+.env
+__pycache__/
+*.pyc
