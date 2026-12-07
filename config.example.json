@@ -1,0 +1,21 @@
+{
+  "mode": "confirm",
+  "chat_id": "@your_channel",
+  "exchanges": "Bybit USDT",
+  "max_leverage": 10,
+  "leverage_type": "isolated",
+  "max_stop_distance_pct": 15.0,
+  "min_stop_distance_pct": 0.3,
+  "max_risk_pct_line": 2.0,
+  "max_signals_per_day": 5,
+  "max_open_trades": 3,
+  "symbol_cooldown_hours": 12,
+  "min_seconds_between_signals": 15,
+  "allowed_symbols": [],
+  "blocked_symbols": [],
+  "allow_long": true,
+  "allow_short": true,
+  "require_rationale": true,
+  "min_rationale_chars": 40,
+  "assume_closed_after_hours": 168
+}

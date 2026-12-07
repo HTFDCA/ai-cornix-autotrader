@@ -1,0 +1,25 @@
+{
+  "symbol": "ETHUSDT",
+  "side": "long",
+  "entries": [
+    3010,
+    2975,
+    2940
+  ],
+  "stop": 2870,
+  "tps": [
+    3080,
+    3150,
+    3240
+  ],
+  "leverage": 5,
+  "leverage_type": "isolated",
+  "stop_trailing": "breakeven",
+  "trigger": "target:1",
+  "rationale": "4h: breakout above the range high, retest held on rising volume; targets are the next resistance zones, stop back inside the range.",
+  "sources": [
+    "own analysis of Bybit 4h candles"
+  ],
+  "timeframe": "4h",
+  "confidence": "medium"
+}

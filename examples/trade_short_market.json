@@ -1,0 +1,20 @@
+{
+  "symbol": "SOLUSDT",
+  "side": "short",
+  "market_entry": true,
+  "reference_price": 182.4,
+  "stop": 188.9,
+  "tps": [
+    178.0,
+    174.5
+  ],
+  "leverage": 3,
+  "stop_trailing": "moving_target",
+  "trigger": "target:1",
+  "rationale": "Idea from a TradingView post (rising wedge on 1h) checked against the chart: two rejections at 186-187, momentum fading. Stop above the wedge high.",
+  "sources": [
+    "https://www.tradingview.com/ideas/ (example source)"
+  ],
+  "timeframe": "1h",
+  "confidence": "low"
+}
